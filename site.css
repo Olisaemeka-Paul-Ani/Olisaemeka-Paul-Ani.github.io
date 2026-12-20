@@ -325,6 +325,129 @@ main a {
   font-variant-numeric: tabular-nums;
 }
 
+/* ---------- article ---------- */
+
+.article { position: relative; }
+
+.crumbs {
+  margin: 0 0 28px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.crumbs a { color: inherit; }
+
+.a-title {
+  margin: 0 0 6px;
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 700;
+  text-wrap: balance;
+}
+.a-date {
+  margin: 0 0 32px;
+  color: var(--muted);
+}
+
+.article p,
+.article ul,
+.article ol { max-width: 600px; margin: 0 0 18px; }
+
+.article h2 {
+  margin: 32px 0 8px;
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 700;
+  scroll-margin-top: 32px;
+}
+
+.article pre {
+  max-width: 640px;
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  overflow-x: auto;
+  border-left: 2px solid var(--rule);
+  font-family: var(--code);
+  font-size: 13px;
+  line-height: 20px;
+}
+.article code { font-family: var(--code); font-size: .85em; }
+.article pre code { font-size: inherit; }
+
+.article figure { max-width: 640px; margin: 0 0 18px; }
+.article figure img { display: block; max-width: 100%; height: auto; }
+.article figcaption {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--muted);
+}
+
+.article sup { font-size: 12px; line-height: 0; }
+.article sup a,
+.notes a { text-decoration: none; }
+.article sup a:hover,
+.notes a:hover { text-decoration: underline; }
+
+.notes { margin-top: 40px; }
+.notes p { font-size: 15px; line-height: 24px; }
+
+.feedback {
+  margin-top: 40px;
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* contents list: wide screens only, in the left margin */
+.toc-wrap { display: none; }
+
+@media (min-width: 1200px) {
+  .toc-wrap {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: calc(100% + 40px);
+    width: 190px;
+    padding-top: 4px;
+  }
+  .toc {
+    position: sticky;
+    top: 48px;
+    display: flex;
+    gap: 14px;
+  }
+  .toc-rail {
+    flex: none;
+    width: 1px;
+    background: var(--rule);
+    opacity: .7;
+  }
+  .toc ol {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .toc a {
+    display: block;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .toc a:hover {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .toc a[aria-current="true"] {
+    color: var(--ink);
+    font-weight: 600;
+  }
+}
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 600px) {
