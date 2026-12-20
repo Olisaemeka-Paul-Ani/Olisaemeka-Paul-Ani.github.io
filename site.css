@@ -235,6 +235,32 @@ main a {
 .xp-list li + li { margin-top: 4px; }
 .xp-list li::marker { color: var(--muted); }
 
+/* ---------- projects ---------- */
+
+.pj-lede { margin-bottom: 32px; }
+
+.pj + .pj { margin-top: 24px; }
+
+.pj-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 16px;
+}
+.pj-name {
+  margin: 0;
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 700;
+}
+.pj-tools {
+  margin: 0;
+  font-size: 15px;
+  line-height: 24px;
+  color: var(--muted);
+}
+.pj-desc { margin: 2px 0 0; }
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 600px) {
