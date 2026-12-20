@@ -153,6 +153,59 @@ main a {
 
 .site-footer .resume-link { margin-left: auto; }
 
+/* ---------- home ---------- */
+
+.home-name { cursor: default; }
+
+.home-name:hover {
+  background: linear-gradient(90deg, var(--ink) 0%, var(--rule) 45%, var(--glimmer) 50%, var(--rule) 55%, var(--ink) 100%);
+  background-size: 250% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: glimmer .8s ease-in-out 1;
+}
+
+@keyframes glimmer {
+  0%   { background-position: 150% center; }
+  100% { background-position: -50% center; }
+}
+
+.ipa {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: -0.012em;
+  color: var(--ink);
+}
+.ipa:first-of-type { margin-top: 8px; }
+.ipa + .ipa { margin-top: 8px; }
+
+.intro {
+  max-width: 600px;
+  margin: 32px 0 0;
+}
+
+.now {
+  max-width: 616px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.now li {
+  position: relative;
+  padding-left: 16px;
+}
+.now li + li { margin-top: 15px; }
+.now li::before {
+  content: "-";
+  position: absolute;
+  left: 0;
+  color: var(--muted);
+}
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 600px) {
