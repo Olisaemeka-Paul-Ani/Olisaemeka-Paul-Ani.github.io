@@ -128,6 +128,31 @@ main a {
   margin: 12px 0 0;
 }
 
+/* ---------- footer ---------- */
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 20px;
+  margin-top: 40px;
+  padding: 16px 0 20px;
+  border-top: 2px solid var(--rule);
+}
+
+.site-footer a {
+  font-size: 18px;
+  line-height: 26px;
+  text-decoration: none;
+}
+.site-footer a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.site-footer .resume-link { margin-left: auto; }
+
 /* ---------- utility ---------- */
 
 .sr-only {
