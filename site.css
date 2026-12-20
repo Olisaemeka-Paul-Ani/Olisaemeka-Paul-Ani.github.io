@@ -102,6 +102,32 @@ summary:focus-visible {
   text-underline-offset: 4px;
 }
 
+/* ---------- main ---------- */
+
+main { margin-top: 80px; }
+main > :last-child { margin-bottom: 0; }
+
+main a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Big page title: Home, Experience, Projects, Thoughts */
+.page-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(28px, 8vw, 44.2px);
+  font-weight: 700;
+  line-height: 1.31;
+  color: var(--ink);
+}
+
+.lede {
+  max-width: 600px;
+  margin: 12px 0 0;
+}
+
 /* ---------- utility ---------- */
 
 .sr-only {
