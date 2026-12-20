@@ -1,0 +1,30 @@
+/* olisa.dev: the only stylesheet. */
+
+:root {
+  --bg: #cfccc8;
+  --ink: #2e2620;
+  --muted: #4b4843;
+  --rule: #94918c;
+  --glimmer: #f1f0eb;
+  --hover: #000;
+  --serif: "Newsreader", ui-serif, Georgia, Cambria, "Times New Roman", serif;
+  --display: "Instrument Serif", "Newsreader", ui-serif, Georgia, serif;
+  --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background: var(--bg) url("images/grain.png") repeat;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 28px;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
