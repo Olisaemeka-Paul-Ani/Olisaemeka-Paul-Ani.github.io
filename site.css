@@ -261,6 +261,70 @@ main a {
 }
 .pj-desc { margin: 2px 0 0; }
 
+/* ---------- thoughts index ---------- */
+
+.t-empty {
+  max-width: 600px;
+  margin: 36px 0 0;
+  color: var(--muted);
+}
+
+.t-sec { margin-top: 36px; }
+.t-sec:not([open]) + .t-sec { margin-top: 16px; }
+
+.t-sec summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  width: fit-content;
+  margin: -8px 0;
+  padding: 8px 0;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+.t-sec summary::-webkit-details-marker { display: none; }
+.t-sec summary:hover .t-name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.t-tog::before {
+  content: "+";
+  font-weight: 400;
+  color: var(--muted);
+}
+.t-sec[open] .t-tog::before { content: "\2212"; }
+
+.t-sub {
+  margin: 0;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.t-list {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.t-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+.t-list li + li { margin-top: 4px; }
+.t-list a {
+  flex: 1;
+  min-width: 0;
+  text-decoration-color: var(--rule);
+}
+.t-list a:hover { text-decoration-color: currentColor; }
+.t-date {
+  flex: none;
+  white-space: nowrap;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 600px) {
