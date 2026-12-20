@@ -1,0 +1,17 @@
+# Olisaemeka Paul Ani
+
+> Systems and infrastructure engineer based in North America. Goes by Olisa.
+
+## Pages
+
+- [Home](https://olisa.dev/): short intro and contact
+- [Experience](https://olisa.dev/experience.html): work history
+- [Projects](https://olisa.dev/projects.html): things he has built, with repo links
+- [Thoughts](https://olisa.dev/thoughts.html): his writing
+
+## Contact
+
+- Email: ani@olisa.dev
+- GitHub: https://github.com/Olisaemeka-Paul-Ani
+- LinkedIn: https://www.linkedin.com/in/olisaemeka-paul-ani
+- Resume: https://olisa.dev/resume.pdf
