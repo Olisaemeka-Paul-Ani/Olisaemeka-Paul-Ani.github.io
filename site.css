@@ -57,6 +57,51 @@ summary:focus-visible {
   font-size: .75em;
 }
 
+/* ---------- header and nav ---------- */
+
+.site-header { padding-top: 28px; }
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  column-gap: 20px;
+  row-gap: 6px;
+  padding-bottom: 11px;
+  border-bottom: 2px solid var(--rule);
+}
+
+.logo-link {
+  display: block;
+  margin-top: -1px;           /* centres the glyph on the link text */
+  line-height: 0;
+}
+.logo-link:hover .logo { opacity: .7; }
+
+.logo {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  font-size: 18px;
+  line-height: 26px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
 /* ---------- utility ---------- */
 
 .sr-only {
