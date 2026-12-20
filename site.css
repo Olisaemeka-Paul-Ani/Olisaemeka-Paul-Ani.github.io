@@ -206,6 +206,35 @@ main a {
   color: var(--muted);
 }
 
+/* ---------- experience ---------- */
+
+.xp-title { margin-bottom: 36px; }
+
+.xp-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: 16px;
+}
+.xp-org { font-weight: 700; }
+.xp-date {
+  color: var(--muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.xp-role {
+  margin: 0;
+  font-style: italic;
+}
+.xp-list {
+  max-width: 640px;
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.xp-list li + li { margin-top: 4px; }
+.xp-list li::marker { color: var(--muted); }
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 600px) {
