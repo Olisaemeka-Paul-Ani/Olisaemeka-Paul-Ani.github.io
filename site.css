@@ -153,6 +153,33 @@ main a {
 
 .site-footer .resume-link { margin-left: auto; }
 
+/* ---------- small screens ---------- */
+
+@media (max-width: 600px) {
+  main { margin-top: 32px; }
+  .intro { margin-top: 24px; }
+  .nav-links a { padding: 11px 0; line-height: 22px; }  /* 44px tap targets */
+  .logo-link { margin-top: 10px; }                     /* keeps the logo level with the padded links */
+  .site-footer { padding-top: 6px; }
+  .site-footer a { padding: 10px 0; }
+  .t-list li { flex-direction: column; gap: 0; }
+  .t-list li + li { margin-top: 8px; }
+}
+
+@media (max-width: 480px) {
+  .nav-links { column-gap: 18px; }
+}
+
+/* ---------- motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none;
+    transition: none;
+  }
+  html { scroll-behavior: auto; }
+}
+
 /* ---------- utility ---------- */
 
 .sr-only {
