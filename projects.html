@@ -1,105 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex, nofollow, noimageindex">
-<title>Projects — Olisaemeka Paul Ani</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Olisaemeka Paul Ani</title>
+<meta name="description" content="Projects built by Olisaemeka Paul Ani.">
+<link rel="canonical" href="https://olisa.dev/projects.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Olisaemeka Paul Ani">
-<meta property="og:title" content="Projects — Olisaemeka Paul Ani">
-<meta property="og:description" content="Projects Olisaemeka Paul Ani has built since starting to program in May 2026.">
+<meta property="og:title" content="Projects · Olisaemeka Paul Ani">
+<meta property="og:description" content="Projects built by Olisaemeka Paul Ani.">
 <meta property="og:url" content="https://olisa.dev/projects.html">
 <meta property="og:image" content="https://olisa.dev/images/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Olisaemeka Paul Ani, systems and infrastructure engineer">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:wght@400;700&family=Newsreader:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Instrument+Serif&family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<div class="page">
 
-<nav class="navbar">
-  <a href="index.html" class="badge">&Oslash;</a>
-  <ul class="nav-links">
-    <li><a href="experience.html" class="underlined">Experience</a></li>
-    <li><a href="projects.html" class="underlined is-current">Projects</a></li>
-    <li><a href="https://github.com/Olisaemeka-Paul-Ani/resume/blob/main/Olisaemeka_Ani_Resume.pdf"  target="_blank" class="underlined" rel="noopener noreferrer">Resume</a></li>
-    <li class="separator" aria-hidden="true"></li>
-    <li><a href="reading.html">Reading</a></li>
-    <li><a href="listening.html">Listening</a></li>
-    <li><a href="photos.html">Photos</a></li>
-    <li><a href="thoughts.html">Thoughts</a></li>
-  </ul>
-  <div class="divider"></div>
-</nav>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main">
+    <a class="logo-link" href="index.html" aria-label="Home"><img class="logo" src="images/logo-chalk.png" alt="" width="20" height="20"></a>
+    <ul class="nav-links">
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="thoughts.html">Thoughts</a></li>
+    </ul>
+  </nav>
+</header>
 
-<div class="projects-content">
-  <h1 class="reading-title">Projects</h1>
-  <p class="reading-body">A short overview of what I&rsquo;ve been working on since I started programming in May 2026. View this as a record of my progress. Check out my <a href="https://github.com/Olisaemeka-Paul-Ani" target="_blank" rel="noopener noreferrer" class="glimmer-link">GitHub</a> to see what else I've been working on.</p>
+<main>
+<h1 class="page-title">Projects</h1>
+<p class="lede pj-lede">A short overview of what I&rsquo;ve been working on since I started programming in May 2026. View this as a record of my progress. Check out my <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani" target="_blank" rel="noopener noreferrer">GitHub</a> to see what else I've been working on.</p>
 
-  <div class="project-list">
-    <div class="project-item">
-      <h2 class="project-title">Headway <a href="https://github.com/Olisaemeka-Paul-Ani/Headway" target="_blank" rel="noopener noreferrer" class="project-status glimmer-link">(Repo)</a></h2>
-      <p class="reading-body"><em>Python &middot; FastAPI &middot; React &middot; Vite &middot; MapLibre GL &middot; TransLink GTFS &middot; Gemini</em></p>
-      <p class="reading-body">Built with a team of three at StormHacks 2026. A transit housing scorer for students hunting off-campus housing &mdash; search an address and get a 0-10 score from real TransLink GTFS data across four weighted factors (commute time, bus frequency, late-night service, walk distance) instead of one black-box number. Draws the real route on the map, including actual SkyTrain track geometry, and generates a plain-English verdict via Gemini without blocking the score on it.</p>
-    </div>
-
-    <div class="project-item">
-      <h2 class="project-title">AstraFetch <a href="https://github.com/Olisaemeka-Paul-Ani/astrafetch" target="_blank" rel="noopener noreferrer" class="project-status glimmer-link">(Repo)</a></h2>
-      <p class="reading-body"><em>C++ &middot; cpr &middot; vcpkg &middot; nlohmann::json &middot; Dear ImGui &middot; Catch2</em></p>
-      <p class="reading-body">A concurrent, segmented HTTP download manager in C++. Runs downloads across a fixed pool of three worker threads pulling from a shared queue, splits a file into concurrent Range-request segments for faster transfers, and supports cooperative pause/resume/cancel with no orphaned temp files. History persists to disk as JSON across restarts, driven by a console interface with a Dear ImGui window layered on top for live, interactive control.</p>
-    </div>
-
-    <div class="project-item">
-      <h2 class="project-title">Ferguson <a href="https://github.com/Olisaemeka-Paul-Ani/ferguson" target="_blank" rel="noopener noreferrer" class="project-status glimmer-link">(Repo)</a></h2>
-      <p class="reading-body"><em>Go &middot; Bubbletea &middot; Lip Gloss &middot; Fantasy Premier League API &middot; Google Gemini &middot; Groq</em></p>
-      <p class="reading-body">A terminal-based Fantasy Premier League dashboard built in Go using the Bubbletea TUI framework and Lip Gloss for styling. Pulls real Premier League data directly from the Fantasy Premier League API &mdash; squad, fixtures, and fixture-difficulty &mdash; and integrates Google Gemini (with a Groq fallback) to generate an AI &ldquo;manager&rsquo;s verdict&rdquo;: a captain pick, bench call, and transfer suggestion based on the real squad data.</p>
-    </div>
-
-    <div class="project-item">
-      <h2 class="project-title">ColorStack SFU Slack Bot <a href="https://github.com/Olisaemeka-Paul-Ani/colorstack-sfu-slack-bot" target="_blank" rel="noopener noreferrer" class="project-status glimmer-link">(Repo)</a></h2>
-      <p class="reading-body"><em>Python &middot; Slack Bolt &middot; Supabase (PostgreSQL) &middot; AWS EC2 &middot; systemd</em></p>
-      <p class="reading-body">A Slack bot built for the ColorStack SFU chapter, running 24/7 on AWS EC2. Welcomes new members with a personalized DM, posts the daily LeetCode challenge and tracks solves and leaderboard standings through Supabase, scrapes a Canadian tech internships repo four times a day to surface fresh postings, and drops motivational content twice a week &mdash; all running as a systemd service with full event logging.</p>
-    </div>
-
-    <div class="project-item">
-      <h2 class="project-title">LeetGrind <a href="https://github.com/Olisaemeka-Paul-Ani/leetgrind" target="_blank" rel="noopener noreferrer" class="project-status glimmer-link">(Repo)</a></h2>
-      <p class="reading-body"><em>TypeScript &middot; React Native &middot; Expo &middot; Supabase Auth</em></p>
-      <p class="reading-body">A mobile accountability app for LeetCode/DSA practice. Features a stats screen with streak tracking, a GitHub-style activity heatmap, per-topic weak-spot breakdowns, and a solved-per-day chart, plus a study-group screen for streak-based accountability with friends. Authentication is handled through Supabase with GitHub and Google OAuth sign-in.</p>
-    </div>
-
-    <div class="project-item">
-      <h2 class="project-title">Student Analytics API <a href="https://github.com/Olisaemeka-Paul-Ani/Student-Analytics-Production-API" target="_blank" rel="noopener noreferrer" class="project-status glimmer-link">(Repo)</a></h2>
-      <p class="reading-body"><em>Python &middot; FastAPI &middot; Pydantic &middot; pytest</em></p>
-      <p class="reading-body">A custom multi-API service for tracking how students learn, built because I couldn't find an existing product that did it. Each Q&amp;A interaction gets logged with a per-topic &ldquo;confusion score,&rdquo; and a summary endpoint turns that raw log into a per-student read &mdash; average confusion, most and least confused topics, and a trend (improving, declining, or stable) computed from their last five interactions against their running average. Rounded out with filtering/pagination and a delete endpoint, backed by a pytest suite.</p>
-    </div>
+<article class="pj">
+  <div class="pj-top">
+    <h2 class="pj-name">Headway</h2>
+    <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani/Headway" target="_blank" rel="noopener noreferrer" aria-label="Headway repository">Repo</a>
   </div>
+  <p class="pj-tools">Python &middot; FastAPI &middot; React &middot; Vite &middot; MapLibre GL &middot; TransLink GTFS &middot; Gemini</p>
+  <p class="pj-desc">Built with a team of three at StormHacks 2026. A transit housing scorer for students hunting off-campus housing &mdash; search an address and get a 0-10 score from real TransLink GTFS data across four weighted factors (commute time, bus frequency, late-night service, walk distance) instead of one black-box number. Draws the real route on the map, including actual SkyTrain track geometry, and generates a plain-English verdict via Gemini without blocking the score on it.</p>
+</article>
+
+<article class="pj">
+  <div class="pj-top">
+    <h2 class="pj-name">AstraFetch</h2>
+    <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani/astrafetch" target="_blank" rel="noopener noreferrer" aria-label="AstraFetch repository">Repo</a>
+  </div>
+  <p class="pj-tools">C++ &middot; cpr &middot; vcpkg &middot; nlohmann::json &middot; Dear ImGui &middot; Catch2</p>
+  <p class="pj-desc">A concurrent, segmented HTTP download manager in C++. Runs downloads across a fixed pool of three worker threads pulling from a shared queue, splits a file into concurrent Range-request segments for faster transfers, and supports cooperative pause/resume/cancel with no orphaned temp files. History persists to disk as JSON across restarts, driven by a console interface with a Dear ImGui window layered on top for live, interactive control.</p>
+</article>
+
+<article class="pj">
+  <div class="pj-top">
+    <h2 class="pj-name">Ferguson</h2>
+    <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani/ferguson" target="_blank" rel="noopener noreferrer" aria-label="Ferguson repository">Repo</a>
+  </div>
+  <p class="pj-tools">Go &middot; Bubbletea &middot; Lip Gloss &middot; Fantasy Premier League API &middot; Google Gemini &middot; Groq</p>
+  <p class="pj-desc">A terminal-based Fantasy Premier League dashboard built in Go using the Bubbletea TUI framework and Lip Gloss for styling. Pulls real Premier League data directly from the Fantasy Premier League API &mdash; squad, fixtures, and fixture-difficulty &mdash; and integrates Google Gemini (with a Groq fallback) to generate an AI &ldquo;manager&rsquo;s verdict&rdquo;: a captain pick, bench call, and transfer suggestion based on the real squad data.</p>
+</article>
+
+<article class="pj">
+  <div class="pj-top">
+    <h2 class="pj-name">ColorStack SFU Slack Bot</h2>
+    <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani/colorstack-sfu-slack-bot" target="_blank" rel="noopener noreferrer" aria-label="ColorStack SFU Slack Bot repository">Repo</a>
+  </div>
+  <p class="pj-tools">Python &middot; Slack Bolt &middot; Supabase (PostgreSQL) &middot; AWS EC2 &middot; systemd</p>
+  <p class="pj-desc">A Slack bot built for the ColorStack SFU chapter, running 24/7 on AWS EC2. Welcomes new members with a personalized DM, posts the daily LeetCode challenge and tracks solves and leaderboard standings through Supabase, scrapes a Canadian tech internships repo four times a day to surface fresh postings, and drops motivational content twice a week &mdash; all running as a systemd service with full event logging.</p>
+</article>
+
+<article class="pj">
+  <div class="pj-top">
+    <h2 class="pj-name">LeetGrind</h2>
+    <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani/leetgrind" target="_blank" rel="noopener noreferrer" aria-label="LeetGrind repository">Repo</a>
+  </div>
+  <p class="pj-tools">TypeScript &middot; React Native &middot; Expo &middot; Supabase Auth</p>
+  <p class="pj-desc">A mobile accountability app for LeetCode/DSA practice. Features a stats screen with streak tracking, a GitHub-style activity heatmap, per-topic weak-spot breakdowns, and a solved-per-day chart, plus a study-group screen for streak-based accountability with friends. Authentication is handled through Supabase with GitHub and Google OAuth sign-in.</p>
+</article>
+
+<article class="pj">
+  <div class="pj-top">
+    <h2 class="pj-name">Student Analytics API</h2>
+    <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani/Student-Analytics-Production-API" target="_blank" rel="noopener noreferrer" aria-label="Student Analytics API repository">Repo</a>
+  </div>
+  <p class="pj-tools">Python &middot; FastAPI &middot; Pydantic &middot; pytest</p>
+  <p class="pj-desc">A custom multi-API service for tracking how students learn, built because I couldn't find an existing product that did it. Each Q&amp;A interaction gets logged with a per-topic &ldquo;confusion score,&rdquo; and a summary endpoint turns that raw log into a per-student read &mdash; average confusion, most and least confused topics, and a trend (improving, declining, or stable) computed from their last five interactions against their running average. Rounded out with filtering/pagination and a delete endpoint, backed by a pytest suite.</p>
+</article>
+</main>
+
+<footer class="site-footer" aria-label="Contact">
+  <a class="ext" href="https://github.com/Olisaemeka-Paul-Ani" target="_blank" rel="noopener noreferrer">GitHub</a>
+  <a class="ext" href="https://www.linkedin.com/in/olisaemeka-paul-ani" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+  <a href="mailto:ani@olisa.dev">ani@olisa.dev</a>
+  <a class="resume-link" href="resume.pdf">Resume</a>
+</footer>
+
 </div>
-
-<div class="content-divider"></div>
-
-<div class="social-links">
-  <a href="https://github.com/Olisaemeka-Paul-Ani" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
-  <a href="https://www.linkedin.com/in/olisaemeka-paul-ani" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
-  <a href="mailto:ani@olisa.dev" class="social-link">Email</a>
-</div>
-
-<script>
-  function syncContentDivider() {
-    var topDivider = document.querySelector(".navbar .divider");
-    var bottomDivider = document.querySelector(".content-divider");
-    if (!topDivider || !bottomDivider) return;
-    var rect = topDivider.getBoundingClientRect();
-    bottomDivider.style.marginLeft = rect.left + "px";
-    bottomDivider.style.width = rect.width + "px";
-  }
-  window.addEventListener("load", syncContentDivider);
-  window.addEventListener("resize", syncContentDivider);
-</script>
-
 </body>
 </html>
