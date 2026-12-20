@@ -28,3 +28,45 @@ body {
   text-size-adjust: 100%;
   -webkit-text-size-adjust: 100%;
 }
+
+/* ---------- page column ---------- */
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- links (shared) ---------- */
+
+a { color: var(--ink); }
+a:hover { color: var(--hover); }
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+/* A link that opens a new tab gets the class "ext".
+   The arrow is decoration; screen readers hear "(opens in new tab)". */
+.ext { white-space: nowrap; }
+.ext::after {
+  content: "\00a0\2197" / " (opens in new tab)";
+  font-size: .75em;
+}
+
+/* ---------- utility ---------- */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
