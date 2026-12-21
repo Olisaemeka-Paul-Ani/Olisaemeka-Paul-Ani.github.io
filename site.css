@@ -230,10 +230,20 @@ main a {
 .xp-list {
   max-width: 640px;
   margin: 8px 0 0;
-  padding-left: 20px;
+  padding: 0;
+  list-style: none;
+}
+.xp-list li {
+  position: relative;
+  padding-left: 16px;
 }
 .xp-list li + li { margin-top: 4px; }
-.xp-list li::marker { color: var(--muted); }
+.xp-list li::before {
+  content: "-";
+  position: absolute;
+  left: 0;
+  color: var(--muted);
+}
 
 /* ---------- projects ---------- */
 
